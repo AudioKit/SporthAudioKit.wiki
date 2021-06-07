@@ -22,15 +22,15 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [abs(\_:)](./abs\(_:\))
-  - [floor(\_:)](./floor\(_:\))
-  - [fract(\_:)](./fract\(_:\))
-  - [log(\_:)](./log\(_:\))
-  - [log10(\_:)](./log10\(_:\))
-  - [max(\_:\_:)](./max\(_:_:\))
-  - [min(\_:\_:)](./min\(_:_:\))
-  - [mixer(\_:\_:balance:)](./mixer\(_:_:balance:\))
-  - [round(\_:)](./round\(_:\))
+  - [abs(\_:)](./abs\(__\))
+  - [floor(\_:)](./floor\(__\))
+  - [fract(\_:)](./fract\(__\))
+  - [log(\_:)](./log\(__\))
+  - [log10(\_:)](./log10\(__\))
+  - [max(\_:\_:)](./max\(____\))
+  - [min(\_:\_:)](./min\(____\))
+  - [mixer(\_:\_:balance:)](./mixer\(____balance_\))
+  - [round(\_:)](./round\(__\))
 
 </details>
 

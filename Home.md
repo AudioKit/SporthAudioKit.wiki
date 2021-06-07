@@ -29,31 +29,31 @@
 
 # Global Functions
 
-  - [abs(\_:​)](./abs\(_:\)):
+  - [abs(\_:​)](./abs\(__\)):
     Performs absolute value on the operation
-  - [floor(\_:​)](./floor\(_:\)):
+  - [floor(\_:​)](./floor\(__\)):
     Performs floor calculation on the operation
-  - [fract(\_:​)](./fract\(_:\)):
+  - [fract(\_:​)](./fract\(__\)):
     Returns the fractional part of the operation (as opposed to the integer part)
-  - [log(\_:​)](./log\(_:\)):
+  - [log(\_:​)](./log\(__\)):
     Performs natural logarithm on the operation
-  - [log10(\_:​)](./log10\(_:\)):
+  - [log10(\_:​)](./log10\(__\)):
     Performs Base 10 logarithm on the operation
-  - [max(*:​*:​)](./max\(_:_:\)):
+  - [max(*:​*:​)](./max\(____\)):
     Maximum of two operations
-  - [max(*:​*:​)](./max\(_:_:\)):
+  - [max(*:​*:​)](./max\(____\)):
     Maximum of an operation and a parameter
-  - [max(*:​*:​)](./max\(_:_:\)):
+  - [max(*:​*:​)](./max\(____\)):
     Maximum of an operation and a parameter
-  - [min(*:​*:​)](./min\(_:_:\)):
+  - [min(*:​*:​)](./min\(____\)):
     Minimum of two operations
-  - [min(*:​*:​)](./min\(_:_:\)):
+  - [min(*:​*:​)](./min\(____\)):
     Minimum of an operation and a parameter
-  - [min(*:​*:​)](./min\(_:_:\)):
+  - [min(*:​*:​)](./min\(____\)):
     Minimum of an operation and a parameter
-  - [round(\_:​)](./round\(_:\)):
+  - [round(\_:​)](./round\(__\)):
     Rounds the operation to the nearest integer
-  - [mixer(*:​*:​balance:​)](./mixer\(_:_:balance:\)):
+  - [mixer(*:​*:​balance:​)](./mixer\(____balance_\)):
     Mix together two parameters
 
 # Extensions
