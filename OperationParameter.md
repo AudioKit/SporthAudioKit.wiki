@@ -25,7 +25,7 @@ public func toMono() -> Operation
 
 ### `toStereo()`
 
-Most parameters are mono, so the dault is to duplicate the parameter in both stereo channels
+Most parameters are mono, so the default is to duplicate the parameter in both stereo channels
 
 ``` swift
 public func toStereo() -> StereoOperation 
@@ -35,7 +35,7 @@ public func toStereo() -> StereoOperation
 
 ### toMono()
 
-Require a function to produce a mono operation regarless of the mono/stereo nature of the parameter
+Require a function to produce a mono operation regarcless of the mono/stereo nature of the parameter
 
 ``` swift
 func toMono() -> Operation

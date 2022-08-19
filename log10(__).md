@@ -6,4 +6,6 @@ Performs Base 10 logarithm on the operation
 public func log10(_ operation: Operation) -> Operation 
 ```
 
-  - parmeter operation: ComputedParameter to operate on
+## Parameters
+
+  - operation: ComputedParameter to operate on
