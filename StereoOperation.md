@@ -97,7 +97,7 @@ public func toStereo() -> StereoOperation
 Helper function for addition
 
 ``` swift
-public static func + (first: StereoOperation, second: StereoOperation) -> StereoOperation 
+static func + (first: StereoOperation, second: StereoOperation) -> StereoOperation 
 ```
 
 #### Parameters

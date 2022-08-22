@@ -18,7 +18,7 @@ public protocol ComputedParameter: OperationParameter
 Add a delay to an incoming signal with optional feedback.
 
 ``` swift
-public func delay(time: Double = 1.0, feedback: OperationParameter = 0.0) -> Operation 
+func delay(time: Double = 1.0, feedback: OperationParameter = 0.0) -> Operation 
 ```
 
 #### Parameters
@@ -31,10 +31,10 @@ public func delay(time: Double = 1.0, feedback: OperationParameter = 0.0) -> Ope
 Smooth variable delay line without varispeed pitch.
 
 ``` swift
-public func smoothDelay(time: OperationParameter = 1.0,
-                            feedback: OperationParameter = 0.0,
-                            samples: Int = 1_024,
-                            maximumDelayTime: Double = 5.0) -> Operation 
+func smoothDelay(time: OperationParameter = 1.0,
+                     feedback: OperationParameter = 0.0,
+                     samples: Int = 1024,
+                     maximumDelayTime: Double = 5.0) -> Operation
 ```
 
 #### Parameters
@@ -49,9 +49,9 @@ public func smoothDelay(time: OperationParameter = 1.0,
 A delay line with cubic interpolation.
 
 ``` swift
-public func variableDelay(time: OperationParameter = 1.0,
-                              feedback: OperationParameter = 0.0,
-                              maximumDelayTime: Double = 5.0) -> Operation 
+func variableDelay(time: OperationParameter = 1.0,
+                       feedback: OperationParameter = 0.0,
+                       maximumDelayTime: Double = 5.0) -> Operation
 ```
 
 #### Parameters
@@ -65,8 +65,8 @@ public func variableDelay(time: OperationParameter = 1.0,
 This will digitally degrade a signal.
 
 ``` swift
-public func bitCrush(bitDepth: OperationParameter = 8,
-                         sampleRate: OperationParameter = 10_000) -> Operation 
+func bitCrush(bitDepth: OperationParameter = 8,
+                  sampleRate: OperationParameter = 10000) -> Operation
 ```
 
 #### Parameters
@@ -79,7 +79,7 @@ public func bitCrush(bitDepth: OperationParameter = 8,
 Clips a signal to a predefined limit, in a "soft" manner.
 
 ``` swift
-public func clip(_ limit: OperationParameter = 1.0) -> Operation 
+func clip(_ limit: OperationParameter = 1.0) -> Operation 
 ```
 
 #### Parameters
@@ -91,10 +91,10 @@ public func clip(_ limit: OperationParameter = 1.0) -> Operation
 Distortion using a modified hyperbolic tangent function.
 
 ``` swift
-public func distort(pregain: OperationParameter = 2.0,
-                        postgain: OperationParameter = 0.5,
-                        positiveShapeParameter: OperationParameter = 0.0,
-                        negativeShapeParameter: OperationParameter = 0.0) -> Operation 
+func distort(pregain: OperationParameter = 2.0,
+                 postgain: OperationParameter = 0.5,
+                 positiveShapeParameter: OperationParameter = 0.0,
+                 negativeShapeParameter: OperationParameter = 0.0) -> Operation
 ```
 
 #### Parameters
@@ -109,7 +109,7 @@ public func distort(pregain: OperationParameter = 2.0,
 An automatic wah effect, ported from Guitarix via Faust.
 
 ``` swift
-public func autoWah(wah: OperationParameter = 0, amplitude: OperationParameter = 0.1) -> Operation 
+func autoWah(wah: OperationParameter = 0, amplitude: OperationParameter = 0.1) -> Operation 
 ```
 
 #### Parameters
@@ -123,7 +123,7 @@ Implements the DC blocking filter Y\[i\] = X\[i\] - X\[i-1\] + (igain \* Y\[i-1\
 Based on work by Perry Cook.
 
 ``` swift
-public func dcBlock() -> Operation 
+func dcBlock() -> Operation 
 ```
 
 #### Parameters
@@ -136,7 +136,7 @@ These filters are Butterworth second-order IIR filters. They offer an almost
 flat passband and very good precision and stopband attenuation.
 
 ``` swift
-public func highPassButterworthFilter(cutoffFrequency: OperationParameter = 500) -> Operation 
+func highPassButterworthFilter(cutoffFrequency: OperationParameter = 500) -> Operation 
 ```
 
 #### Parameters
@@ -148,7 +148,7 @@ public func highPassButterworthFilter(cutoffFrequency: OperationParameter = 500)
 A complement to the LowPassFilter.
 
 ``` swift
-public func highPassFilter(halfPowerPoint: OperationParameter = 1_000) -> Operation 
+func highPassFilter(halfPowerPoint: OperationParameter = 1000) -> Operation 
 ```
 
 #### Parameters
@@ -160,9 +160,9 @@ public func highPassFilter(halfPowerPoint: OperationParameter = 1_000) -> Operat
 Analogue model of the Korg 35 Lowpass Filter
 
 ``` swift
-public func korgLowPassFilter(cutoffFrequency: OperationParameter = 1_000.0,
-                                  resonance: OperationParameter = 1.0,
-                                  saturation: OperationParameter = 0.0) -> Operation 
+func korgLowPassFilter(cutoffFrequency: OperationParameter = 1000.0,
+                           resonance: OperationParameter = 1.0,
+                           saturation: OperationParameter = 0.0) -> Operation
 ```
 
 #### Parameters
@@ -182,7 +182,7 @@ These filters are Butterworth second-order IIR filters. They offer an almost
 flat passband and very good precision and stopband attenuation.
 
 ``` swift
-public func lowPassButterworthFilter(cutoffFrequency: OperationParameter = 1_000) -> Operation 
+func lowPassButterworthFilter(cutoffFrequency: OperationParameter = 1000) -> Operation 
 ```
 
 #### Parameters
@@ -194,7 +194,7 @@ public func lowPassButterworthFilter(cutoffFrequency: OperationParameter = 1_000
 A first-order recursive low-pass filter with variable frequency response.
 
 ``` swift
-public func lowPassFilter(halfPowerPoint: OperationParameter = 1_000) -> Operation 
+func lowPassFilter(halfPowerPoint: OperationParameter = 1000) -> Operation 
 ```
 
 #### Parameters
@@ -208,8 +208,8 @@ can be created using  passing an impulse through a combination of modal
 filters.
 
 ``` swift
-public func modalResonanceFilter(frequency: OperationParameter = 500.0,
-                                     qualityFactor: OperationParameter = 50.0) -> Operation 
+func modalResonanceFilter(frequency: OperationParameter = 500.0,
+                              qualityFactor: OperationParameter = 50.0) -> Operation
 ```
 
 #### Parameters
@@ -226,8 +226,8 @@ Napoli). This implementation is probably a more accurate digital
 representation of the original analogue filter.
 
 ``` swift
-public func moogLadderFilter(cutoffFrequency: OperationParameter = 1_000,
-                                 resonance: OperationParameter = 0.5) -> Operation 
+func moogLadderFilter(cutoffFrequency: OperationParameter = 1000,
+                          resonance: OperationParameter = 0.5) -> Operation
 ```
 
 #### Parameters
@@ -240,8 +240,8 @@ public func moogLadderFilter(cutoffFrequency: OperationParameter = 1_000,
 A second-order resonant filter.
 
 ``` swift
-public func resonantFilter(frequency: OperationParameter = 4_000.0,
-                               bandwidth: OperationParameter = 1_000.0) -> Operation 
+func resonantFilter(frequency: OperationParameter = 4000.0,
+                        bandwidth: OperationParameter = 1000.0) -> Operation
 ```
 
 #### Parameters
@@ -256,8 +256,8 @@ can be created using  passing an impulse through a combination of modal
 filters.
 
 ``` swift
-public func stringResonator(frequency: OperationParameter = 100.0,
-                                feedback: OperationParameter = 0.95) -> Operation 
+func stringResonator(frequency: OperationParameter = 100.0,
+                         feedback: OperationParameter = 0.95) -> Operation
 ```
 
 #### Parameters
@@ -270,9 +270,9 @@ public func stringResonator(frequency: OperationParameter = 100.0,
 3-pole (18 db/oct slope) Low-Pass filter with resonance and tanh distortion.
 
 ``` swift
-public func threePoleLowPassFilter(distortion: OperationParameter = 0.5,
-                                       cutoffFrequency: OperationParameter = 1_500,
-                                       resonance: OperationParameter = 0.5) -> Operation 
+func threePoleLowPassFilter(distortion: OperationParameter = 0.5,
+                                cutoffFrequency: OperationParameter = 1500,
+                                resonance: OperationParameter = 0.5) -> Operation
 ```
 
 #### Parameters
@@ -293,7 +293,7 @@ three series allpass units, followed by four parallel comb filters, and two
 decorrelation delay lines in parallel at the output.
 
 ``` swift
-public func reverberateWithChowning() -> Operation 
+func reverberateWithChowning() -> Operation 
 ```
 
 ### `reverberateWithCombFilter(reverbDuration:loopDuration:)`
@@ -305,8 +305,8 @@ for a signal to decay to 1/1000, or 60dB down from its original amplitude).
 Output from a comb filter will appear only after loopDuration seconds.
 
 ``` swift
-public func reverberateWithCombFilter(reverbDuration: OperationParameter = 1.0,
-                                          loopDuration: OperationParameter = 0.1) -> Operation 
+func reverberateWithCombFilter(reverbDuration: OperationParameter = 1.0,
+                                   loopDuration: OperationParameter = 0.1) -> Operation
 ```
 
 #### Parameters
@@ -321,8 +321,8 @@ modeling scattering junction of 8 lossless waveguides of equal
 characteristic impedance.
 
 ``` swift
-public func reverberateWithCostello(feedback: OperationParameter = 0.6,
-                                        cutoffFrequency: OperationParameter = 4_000) -> StereoOperation 
+func reverberateWithCostello(feedback: OperationParameter = 0.6,
+                                 cutoffFrequency: OperationParameter = 4000) -> StereoOperation
 ```
 
 #### Parameters
@@ -339,8 +339,8 @@ reverberation time (defined as the time in seconds for a signal to decay to
 appear immediately.
 
 ``` swift
-public func reverberateWithFlatFrequencyResponse(reverbDuration: OperationParameter = 0.5,
-                                                     loopDuration: Double = 0.1) -> Operation 
+func reverberateWithFlatFrequencyResponse(reverbDuration: OperationParameter = 0.5,
+                                              loopDuration: Double = 0.1) -> Operation
 ```
 
 #### Parameters
@@ -353,7 +353,7 @@ public func reverberateWithFlatFrequencyResponse(reverbDuration: OperationParame
 Tracked amplitude
 
 ``` swift
-public func trackedAmplitude(_ trackedAmplitude: OperationParameter = 0) -> Operation 
+func trackedAmplitude(_: OperationParameter = 0) -> Operation 
 ```
 
 #### Parameters
@@ -365,7 +365,7 @@ public func trackedAmplitude(_ trackedAmplitude: OperationParameter = 0) -> Oper
 Panner
 
 ``` swift
-public func pan(_ pan: OperationParameter = 0) -> StereoOperation 
+func pan(_ pan: OperationParameter = 0) -> StereoOperation 
 ```
 
 #### Parameters
@@ -378,7 +378,7 @@ public func pan(_ pan: OperationParameter = 0) -> StereoOperation
 Stereo Panner
 
 ``` swift
-public func stereoPan(_ pan: OperationParameter = 0) -> StereoOperation 
+func stereoPan(_ pan: OperationParameter = 0) -> StereoOperation 
 ```
 
 #### Parameters
@@ -391,7 +391,7 @@ public func stereoPan(_ pan: OperationParameter = 0) -> StereoOperation
 Alter the average frequency of signal
 
 ``` swift
-public func pitchShift(semitones: OperationParameter = 0) -> Operation 
+func pitchShift(semitones: OperationParameter = 0) -> Operation 
 ```
 
 #### Parameters

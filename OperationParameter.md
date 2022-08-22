@@ -20,7 +20,7 @@ public protocol OperationParameter: CustomStringConvertible
 Most parameters are mono, so the default is just to return the parameter wrapped in a mono operation
 
 ``` swift
-public func toMono() -> Operation 
+func toMono() -> Operation 
 ```
 
 ### `toStereo()`
@@ -28,7 +28,7 @@ public func toMono() -> Operation
 Most parameters are mono, so the default is to duplicate the parameter in both stereo channels
 
 ``` swift
-public func toStereo() -> StereoOperation 
+func toStereo() -> StereoOperation 
 ```
 
 ## Requirements

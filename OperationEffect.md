@@ -19,7 +19,7 @@ Initialize the generator for stereo (2 channels)
 ``` swift
 public convenience init(_ input: Node,
                             channelCount: Int,
-                            operations: (StereoOperation, [Operation]) -> [Operation]) 
+                            operations: (StereoOperation, [Operation]) -> [Operation])
 ```
 
 #### Parameters
@@ -34,7 +34,7 @@ Initialize the generator for stereo (2 channels)
 
 ``` swift
 public convenience init(_ input: Node,
-                            operation: (StereoOperation, [Operation]) -> ComputedParameter) 
+                            operation: (StereoOperation, [Operation]) -> ComputedParameter)
 ```
 
 #### Parameters
